@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Médicos</h1>
+<a class="btn btn-primary mb-3" href="{% url 'medico_create' %}">Novo médico</a>
+<table class="table table-striped">
+  <thead><tr><th>Nome</th><th>CRM</th><th>Especialidade</th><th>Telefone</th></tr></thead>
+  <tbody>
+  {% for m in medicos %}
+    <tr><td>{{ m.nome }}</td><td>{{ m.crm }}</td><td>{{ m.especialidade.nome }}</td><td>{{ m.telefone }}</td></tr>
+  {% empty %}
+    <tr><td colspan="4">Nenhum médico cadastrado.</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
