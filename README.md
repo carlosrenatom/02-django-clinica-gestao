@@ -2,7 +2,6 @@
 
 Sistema web para gerenciar uma clínica: **pacientes, médicos/especialidades e consultas com agendamento**, com regras de conflito de horário, autenticação, Django Admin e API REST.
 
-Projeto 2 do guia *Projetos Open Source para Faculdade* — feito para ser um projeto de software de faculdade, pronto para o GitHub.
 
 ## Tecnologias
 
