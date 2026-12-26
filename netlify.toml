@@ -1,0 +1,4 @@
+[build]
+  base = "web-demo"
+  publish = "."
+  command = "cp ../clinica/models.py source.txt"
